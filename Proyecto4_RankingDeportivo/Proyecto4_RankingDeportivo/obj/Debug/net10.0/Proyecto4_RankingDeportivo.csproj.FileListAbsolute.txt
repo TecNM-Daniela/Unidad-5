@@ -1,0 +1,16 @@
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\bin\Debug\net10.0\Proyecto4_RankingDeportivo.exe
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\bin\Debug\net10.0\Proyecto4_RankingDeportivo.deps.json
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\bin\Debug\net10.0\Proyecto4_RankingDeportivo.runtimeconfig.json
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\bin\Debug\net10.0\Proyecto4_RankingDeportivo.dll
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\bin\Debug\net10.0\Proyecto4_RankingDeportivo.pdb
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\obj\Debug\net10.0\Proyecto4_RankingDeportivo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\obj\Debug\net10.0\Proyecto4_RankingDeportivo.AssemblyInfoInputs.cache
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\obj\Debug\net10.0\Proyecto4_RankingDeportivo.AssemblyInfo.cs
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\obj\Debug\net10.0\Proyecto4_RankingDeportivo.csproj.CoreCompileInputs.cache
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\obj\Debug\net10.0\Proyecto4_RankingDeportivo.sourcelink.json
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\obj\Debug\net10.0\Proyecto4_RankingDeportivo.dll
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\obj\Debug\net10.0\refint\Proyecto4_RankingDeportivo.dll
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\obj\Debug\net10.0\Proyecto4_RankingDeportivo.pdb
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\obj\Debug\net10.0\Proyecto4_RankingDeportivo.genruntimeconfig.cache
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\obj\Debug\net10.0\ref\Proyecto4_RankingDeportivo.dll
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto4_RankingDeportivo\Proyecto4_RankingDeportivo\obj\Debug\net10.0\Proyecto.6942233C.Up2Date
