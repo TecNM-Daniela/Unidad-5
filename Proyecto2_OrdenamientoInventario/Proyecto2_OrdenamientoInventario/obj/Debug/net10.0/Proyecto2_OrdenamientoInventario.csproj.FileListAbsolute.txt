@@ -1,0 +1,16 @@
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\bin\Debug\net10.0\Proyecto2_OrdenamientoInventario.exe
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\bin\Debug\net10.0\Proyecto2_OrdenamientoInventario.deps.json
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\bin\Debug\net10.0\Proyecto2_OrdenamientoInventario.runtimeconfig.json
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\bin\Debug\net10.0\Proyecto2_OrdenamientoInventario.dll
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\bin\Debug\net10.0\Proyecto2_OrdenamientoInventario.pdb
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\obj\Debug\net10.0\Proyecto2_OrdenamientoInventario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\obj\Debug\net10.0\Proyecto2_OrdenamientoInventario.AssemblyInfoInputs.cache
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\obj\Debug\net10.0\Proyecto2_OrdenamientoInventario.AssemblyInfo.cs
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\obj\Debug\net10.0\Proyecto2_OrdenamientoInventario.csproj.CoreCompileInputs.cache
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\obj\Debug\net10.0\Proyecto2_OrdenamientoInventario.sourcelink.json
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\obj\Debug\net10.0\Proyecto2_OrdenamientoInventario.dll
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\obj\Debug\net10.0\refint\Proyecto2_OrdenamientoInventario.dll
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\obj\Debug\net10.0\Proyecto2_OrdenamientoInventario.pdb
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\obj\Debug\net10.0\Proyecto2_OrdenamientoInventario.genruntimeconfig.cache
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\obj\Debug\net10.0\ref\Proyecto2_OrdenamientoInventario.dll
+C:\Users\isabe\Desktop\Estructura de datos\Proyecto2_OrdenamientoInventario\Proyecto2_OrdenamientoInventario\obj\Debug\net10.0\Proyecto.94847380.Up2Date
