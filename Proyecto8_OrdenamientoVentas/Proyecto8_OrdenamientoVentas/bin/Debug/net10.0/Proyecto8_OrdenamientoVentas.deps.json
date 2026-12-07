@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Proyecto8_OrdenamientoVentas/1.0.0": {
+        "runtime": {
+          "Proyecto8_OrdenamientoVentas.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Proyecto8_OrdenamientoVentas/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
