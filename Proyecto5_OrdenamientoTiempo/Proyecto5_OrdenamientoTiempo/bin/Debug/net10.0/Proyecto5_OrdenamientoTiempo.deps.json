@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Proyecto5_OrdenamientoTiempo/1.0.0": {
+        "runtime": {
+          "Proyecto5_OrdenamientoTiempo.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Proyecto5_OrdenamientoTiempo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
